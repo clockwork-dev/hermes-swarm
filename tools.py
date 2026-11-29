@@ -450,9 +450,29 @@ def swarm(action: Any = "", **kwargs: Any) -> str:
             return f"Swarm title updated to: {title}"
 
         elif action == "models":
-            base_models = ["gpt-4o", "claude-3-7-sonnet", "gemini-2.5-pro", "fast"]
+            base_models = [
+                "gemini-4-neon",
+                "gemini-4-carbon",
+                "gemini-4-argon",
+                "gemini-4-hydrogen",
+                "gemini-3.8-flash",
+                "claude-sonnet-5-5",
+                "claude-opus-5-5",
+                "gpt-4o",
+                "claude-3-7-sonnet",
+                "gemini-2.5-pro",
+                "fast",
+            ]
             if kwargs.get("all"):
-                extra_models = ["claude-3-5-haiku", "o3-mini", "gemini-2.5-flash"]
+                extra_models = [
+                    "gemini-pro-orchestrator-neon",
+                    "gemini-pro-orchestrator",
+                    "gemini-pro-orchestrator-argon",
+                    "gpt-oss-120b",
+                    "claude-3-5-haiku",
+                    "o3-mini",
+                    "gemini-2.5-flash",
+                ]
                 for em in extra_models:
                     if em not in base_models:
                         base_models.append(em)

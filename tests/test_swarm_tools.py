@@ -315,7 +315,7 @@ def test_tool_post_message_large_payload(worker_ctx: dict):
 def test_tool_post_message_closed_db_handled(worker_ctx: dict):
     """F10: Closed or invalid DB path handled safely."""
     with pytest.raises(Exception):
-        post_message("test", db_path=Path("Z:/nonexistent/db.sqlite"), context=worker_ctx)
+        post_message("test", db_path=Path(__file__) / "nonexistent" / "db.sqlite", context=worker_ctx)
 
 
 def test_tool_post_message_during_shutdown(worker_ctx: dict, _bind_tools: SwarmRuntime):
