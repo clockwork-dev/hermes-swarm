@@ -1,6 +1,6 @@
 # hermes-swarm — Native `/swarm` & `/teamwork` Multi-Agent Plugin for Hermes Agent
 
-Production-grade in-session multi-agent swarm orchestration and autonomous teamwork coordination plugin for **Hermes Agent** (`>=0.21.4`, verified on `v0.23.1`).
+Production-grade in-session multi-agent swarm orchestration and autonomous teamwork coordination plugin for **Hermes Agent** (`>=0.21.4`, verified on `v0.23.6`).
 
 ---
 

@@ -453,9 +453,7 @@ def swarm(action: Any = "", **kwargs: Any) -> str:
             base_models = [
                 "gemini-4-neon",
                 "gemini-4-carbon",
-                "gemini-4-argon",
                 "gemini-4-hydrogen",
-                "gemini-3.8-flash",
                 "claude-sonnet-5-5",
                 "claude-opus-5-5",
                 "gpt-4o",
@@ -468,7 +466,6 @@ def swarm(action: Any = "", **kwargs: Any) -> str:
                     "gemini-pro-orchestrator-neon",
                     "gemini-pro-orchestrator",
                     "gemini-pro-orchestrator-argon",
-                    "gpt-oss-120b",
                     "claude-3-5-haiku",
                     "o3-mini",
                     "gemini-2.5-flash",
