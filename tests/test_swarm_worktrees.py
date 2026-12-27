@@ -152,7 +152,7 @@ def test_plugin_yaml_valid():
         manifest = loader(f)
     assert isinstance(manifest, dict), "plugin.yaml must parse as a dictionary"
     assert manifest.get("name") == "swarm"
-    assert manifest.get("version") == "1.1.0"
+    assert manifest.get("version") == "1.1.1"
     assert manifest.get("kind") in ("extension", "hybrid", "standalone")
     assert "description" in manifest
     assert manifest.get("entrypoint") == "plugins.swarm:register"

@@ -1,6 +1,6 @@
 [project]
 name = "hermes-swarm"
-version = "1.1.0"
+version = "1.1.1"
 description = "Native in-session Swarm & Teamwork multi-agent orchestration plugin for Hermes Agent"
 readme = "README.md"
 requires-python = ">=3.11"

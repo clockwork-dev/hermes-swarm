@@ -71,9 +71,9 @@ def test_tool_swarm_models(coordinator_ctx: dict):
     """F9: Coordinator calls swarm(action='models') listing available models."""
     res = swarm(action="models", all=True, context=coordinator_ctx)
     assert "Available models" in res
-    for active in ("gemini-4-neon", "gemini-4-carbon", "gemini-4-hydrogen", "claude-sonnet-5-5", "gemini-pro-orchestrator"):
+    for active in ("gemini-4-neon", "gemini-4-carbon", "gemini-helium", "gemini-4-hydrogen", "claude-sonnet-5-5", "gemini-pro-orchestrator"):
         assert active in res
-    for retired in ("gemini-4-argon", "gemini-3.8-flash", "gpt-oss-120b"):
+    for retired in ("gemini-4-argon", "gemini-3.8-flash", "gpt-oss-120b", "gemini-pro-orchestrator-argon"):
         assert retired not in res
 
 
